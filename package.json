@@ -1,0 +1,23 @@
+{
+  "name": "paseo-t3-themes",
+  "version": "0.1.0",
+  "description": "All six T3 Code color themes, light and dark, for Paseo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/matchy233/paseo-t3-themes.git"
+  },
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --dir tests"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "^0.18.1",
+    "@types/react": "~19.2.0",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4",
+    "zod": "^4.4.3"
+  }
+}
