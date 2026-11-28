@@ -1,0 +1,13 @@
+{
+  "id": "t3-themes",
+  "name": "T3 Themes",
+  "description": "All six T3 Code color themes, light and dark. An unofficial port.",
+  "requirements": {
+    "paseo": ">=0.16.0"
+  },
+  "translations": {
+    "zh-CN": {
+      "description": "T3 Code 的全部六套配色（明暗两版）。非官方移植。"
+    }
+  }
+}
