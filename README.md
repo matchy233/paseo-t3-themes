@@ -1,7 +1,11 @@
 <h3 align="center">
   <img src="assets/icon.png" width="80" alt="Logo"><br><br>
-  T3 Themes for <a href="https://paseo.sh">Paseo</a>
+  ε⊤ Themes
 </h3>
+
+<p align="center">
+  A port of <a href="https://github.com/pingdotgg/t3code">T3 Code</a> themes for <a href="https://paseo.sh">Paseo</a>
+</p>
 
 <p align="center">
   <a href="#previews">Previews</a>
@@ -23,7 +27,7 @@
 </p>
 
 <p align="center">
-  The six color themes of <a href="https://github.com/pingdotgg/t3code">T3 Code</a>, each in light and dark:<br>
+  Six color themes, each in light and dark:<br>
   <b>T3 Code</b>, <b>T3 Chat</b>, <b>T3 Grove</b>, <b>T3 Ocean</b>, <b>T3 Ember</b>, and <b>T3 Iris</b>.<br>
   An unofficial port, not affiliated with or endorsed by T3 Tools Inc.
 </p>

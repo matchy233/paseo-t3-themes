@@ -1,7 +1,7 @@
 {
   "id": "t3-themes",
-  "name": "T3 Themes",
-  "description": "All six T3 Code color themes, light and dark. An unofficial port.",
+  "name": "ε⊤ Themes",
+  "description": "An unofficial port of T3 Code's six color themes to Paseo, each in light and dark.",
   "icon": "assets/icon.png",
   "media": [
     "assets/dark.png",
@@ -12,7 +12,7 @@
   },
   "translations": {
     "zh-CN": {
-      "description": "T3 Code 的全部六套配色（明暗两版）。非官方移植。"
+      "description": "T3 Code 六套配色（明暗两版）的 Paseo 非官方移植。"
     }
   }
 }

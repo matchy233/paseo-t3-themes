@@ -1,7 +1,7 @@
 {
   "name": "paseo-t3-themes",
   "version": "0.1.0",
-  "description": "All six T3 Code color themes, light and dark, for Paseo",
+  "description": "An unofficial port of T3 Code's six color themes to Paseo, each in light and dark.",
   "license": "MIT",
   "repository": {
     "type": "git",
