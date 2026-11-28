@@ -1,23 +1,37 @@
-<p align="center">
-  <img src="assets/icon.png" alt="T3 Themes logo" width="128" height="128">
-</p>
-
-<h1 align="center">T3 Themes for Paseo</h1>
-
-<p align="center">
-  Six color themes from <a href="https://github.com/pingdotgg/t3code">T3 Code</a>, each in light and dark, for <a href="https://paseo.sh">Paseo</a>:<br>
-  <b>T3 Code</b>, <b>T3 Chat</b>, <b>T3 Grove</b>, <b>T3 Ocean</b>, <b>T3 Ember</b>, and <b>T3 Iris</b>.
-</p>
+<h3 align="center">
+  <img src="assets/icon.png" width="80" alt="Logo"><br><br>
+  T3 Themes for <a href="https://paseo.sh">Paseo</a>
+</h3>
 
 <p align="center">
-  <sub>An unofficial port, not affiliated with or endorsed by T3 Tools Inc.</sub>
+  <a href="#previews">Previews</a>
+  ·
+  <a href="#install">Install</a>
+  ·
+  <a href="#choose-a-theme">Choose a theme</a>
+  ·
+  <a href="#what-changes">What changes</a>
 </p>
 
-## Themes
+<p align="center">
+  <img src="https://img.shields.io/badge/Paseo-%E2%89%A5%200.16.0-7253b9?style=flat-square" alt="Paseo 0.16.0 or later">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1b7d50?style=flat-square" alt="MIT license"></a>
+</p>
 
-Each screenshot shows a 2×3 grid of the Paseo workspace in all six themes (left to right, top to bottom: T3 Code, T3 Chat, T3 Grove, T3 Ocean, T3 Ember, T3 Iris).
+<p align="center">
+  <img src="assets/preview.png" alt="The Paseo sidebar in all six themes, light above dark: T3 Code, T3 Chat, T3 Grove, T3 Ocean, T3 Ember, T3 Iris">
+</p>
 
-### Light
+<p align="center">
+  The six color themes of <a href="https://github.com/pingdotgg/t3code">T3 Code</a>, each in light and dark:<br>
+  <b>T3 Code</b>, <b>T3 Chat</b>, <b>T3 Grove</b>, <b>T3 Ocean</b>, <b>T3 Ember</b>, and <b>T3 Iris</b>.<br>
+  An unofficial port, not affiliated with or endorsed by T3 Tools Inc.
+</p>
+
+## Previews
+
+<details>
+<summary>☀️ Light</summary>
 
 ![T3 Code Light, T3 Chat Light, T3 Grove Light, T3 Ocean Light, T3 Ember Light, and T3 Iris Light](assets/light.png)
 
@@ -30,7 +44,10 @@ Each screenshot shows a 2×3 grid of the Paseo workspace in all six themes (left
 | **T3 Ember Light** | `#f9f7f5` | `#f3eae5` | `#241523` | `#ae552a` |
 | **T3 Iris Light** | `#f8f7f9` | `#edeaf4` | `#241523` | `#7253b9` |
 
-### Dark
+</details>
+
+<details>
+<summary>🌙 Dark</summary>
 
 ![T3 Code Dark, T3 Chat Dark, T3 Grove Dark, T3 Ocean Dark, T3 Ember Dark, and T3 Iris Dark](assets/dark.png)
 
@@ -42,6 +59,8 @@ Each screenshot shows a 2×3 grid of the Paseo workspace in all six themes (left
 | **T3 Ocean Dark** | `#17212b` | `#1e2d3b` | `#fffaff` | `#70b9ee` |
 | **T3 Ember Dark** | `#291e1a` | `#39281f` | `#fffaff` | `#f09a64` |
 | **T3 Iris Dark** | `#1d1929` | `#272139` | `#fffaff` | `#9d7df2` |
+
+</details>
 
 ## Install
 
@@ -81,6 +100,9 @@ Tested on the official Paseo web app (0.18.1). Phone apps and relay connections 
 - Error and warning colors, most terminal colors, syntax highlighting, and T3's sidebar artwork stay as Paseo draws them.
 - Dark themes use T3's `focus` color for `accent`. Paseo labels accent buttons with the background color, and T3 Chat Dark's `accent` is too dim for button text (`focus` and `accent` are identical in the other five dark themes).
 
+<details>
+<summary>Color role mapping</summary>
+
 | Paseo token | T3 role (light) | T3 role (dark) |
 | --- | --- | --- |
 | `background` | `canvas` | `canvas` |
@@ -96,6 +118,8 @@ Tested on the official Paseo web app (0.18.1). Phone apps and relay connections 
 | `raised` | `surfaceRaised` | `canvas` |
 | `control` | `secondary` | `muted` |
 | `accent` | `accent` | `focus` |
+
+</details>
 
 ## Development
 
