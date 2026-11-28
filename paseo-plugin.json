@@ -2,6 +2,7 @@
   "id": "t3-themes",
   "name": "T3 Themes",
   "description": "All six T3 Code color themes, light and dark. An unofficial port.",
+  "icon": "assets/icon.png",
   "requirements": {
     "paseo": ">=0.16.0"
   },
