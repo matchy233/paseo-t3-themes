@@ -2,7 +2,7 @@
 # requires-python = ">=3.11"
 # dependencies = ["pillow==12.0.0"]
 # ///
-"""Draw assets/icon.png: "T3" striped with each theme's dark accent on the T3 Code dark canvas.
+"""Draw assets/icon.png: "ε⊤" striped with each theme's dark accent on the T3 Code dark canvas.
 
 Usage: uv run scripts/generate_icon.py
 """
@@ -19,14 +19,14 @@ SIZE = 512
 SCALE = 4
 STROKE = 50
 SLANT = 0.5
-# Our own rounded letterforms: T3's trademark policy rules out reusing its wordmark.
+# "ε⊤" is T3 mirrored, in our own rounded strokes: T3's trademark policy rules out its wordmark.
 LINES = [
-    ((102, 156), (250, 156)),
-    ((176, 156), (176, 356)),
-    ((338, 256), (360, 256)),
+    ((262, 156), (410, 156)),
+    ((336, 156), (336, 356)),
+    ((152, 256), (174, 256)),
 ]
 # Center, radius, start and end angle in degrees, clockwise from the positive x axis.
-BOWLS = [((360, 206), 50, -148, 90), ((360, 306), 50, -90, 148)]
+BOWLS = [((152, 206), 50, 90, 328), ((152, 306), 50, 32, 270)]
 
 
 def dark_colors(typescript: str, key: str) -> list[str]:
