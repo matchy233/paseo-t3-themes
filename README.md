@@ -1,8 +1,17 @@
-# T3 Themes for Paseo
+<p align="center">
+  <img src="assets/icon.png" alt="T3 Themes logo" width="128" height="128">
+</p>
 
-Six color themes from [T3 Code](https://github.com/pingdotgg/t3code), each in light and dark, for [Paseo](https://paseo.sh): **T3 Code**, **T3 Chat**, **T3 Grove**, **T3 Ocean**, **T3 Ember**, and **T3 Iris**.
+<h1 align="center">T3 Themes for Paseo</h1>
 
-This is an unofficial port and is not affiliated with or endorsed by T3 Tools Inc.
+<p align="center">
+  Six color themes from <a href="https://github.com/pingdotgg/t3code">T3 Code</a>, each in light and dark, for <a href="https://paseo.sh">Paseo</a>:<br>
+  <b>T3 Code</b>, <b>T3 Chat</b>, <b>T3 Grove</b>, <b>T3 Ocean</b>, <b>T3 Ember</b>, and <b>T3 Iris</b>.
+</p>
+
+<p align="center">
+  <sub>An unofficial port, not affiliated with or endorsed by T3 Tools Inc.</sub>
+</p>
 
 ## Themes
 
