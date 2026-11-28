@@ -62,14 +62,18 @@ paseo plugin remove t3-themes
 
 ## Choose a theme
 
-Open **Settings → Appearance** and select a theme from the picker.
+Open **Settings → Appearance** and select one of these 12 entries:
 
-| App build | Picker entries |
-| --- | --- |
-| Official Paseo apps | 12 entries: `T3 Code Light`, `T3 Code Dark`, `T3 Chat Light`, `T3 Chat Dark`, `T3 Grove Light`, `T3 Grove Dark`, `T3 Ocean Light`, `T3 Ocean Dark`, `T3 Ember Light`, `T3 Ember Dark`, `T3 Iris Light`, `T3 Iris Dark` |
-| Apps built from [matchy233/paseo](https://github.com/matchy233/paseo) | 6 entries that follow the system light/dark setting: `T3 Code`, `T3 Chat`, `T3 Grove`, `T3 Ocean`, `T3 Ember`, `T3 Iris` |
+| Theme | Light entry | Dark entry |
+| --- | --- | --- |
+| **T3 Code** | `T3 Code Light` | `T3 Code Dark` |
+| **T3 Chat** | `T3 Chat Light` | `T3 Chat Dark` |
+| **T3 Grove** | `T3 Grove Light` | `T3 Grove Dark` |
+| **T3 Ocean** | `T3 Ocean Light` | `T3 Ocean Dark` |
+| **T3 Ember** | `T3 Ember Light` | `T3 Ember Dark` |
+| **T3 Iris** | `T3 Iris Light` | `T3 Iris Dark` |
 
-Tested on the official Paseo web app (0.18.1) and the `matchy233/paseo` fork web build (0.17.6). Phone apps and relay connections have not been tested.
+Tested on the official Paseo web app (0.18.1). Phone apps and relay connections have not been tested.
 
 ## What changes
 

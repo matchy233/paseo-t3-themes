@@ -1,6 +1,6 @@
 为 Paseo 添加 T3 Code 的六套配色，每套都有亮色和暗色：T3 Code、T3 Chat、Grove、Ocean、Ember 和 Iris。这是非官方移植，与 T3 Tools Inc. 没有关联，也未获其认可。
 
-在 Settings → Appearance 里选择主题。官方 Paseo 应用里每套主题分为亮色和暗色两项。用 matchy233/paseo 分支构建的应用里每套主题只有一项，跟随系统的明暗设置。
+在 Settings → Appearance 里选择主题。每套主题分为亮色和暗色两项。
 
 ## 使用要求
 
