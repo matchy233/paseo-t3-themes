@@ -15,13 +15,28 @@ interface SystemThemeHost {
   }): unknown;
 }
 
-export function registerTheme(client: PluginClientContext, { id, name, light, dark }: Palette) {
+export function registerTheme(client: PluginClientContext, palette: Palette) {
+  if (registerSystemTheme(client, palette)) return;
+  const { id, name, light, dark } = palette;
+  client.addTheme({ id: `${id}-light`, name: `${name} Light`, appearance: "light", colors: light });
+  client.addTheme({ id: `${id}-dark`, name: `${name} Dark`, appearance: "dark", colors: dark });
+}
+
+/** Returns whether this app took the theme: one daemon serves apps that do and apps that don't. */
+function registerSystemTheme(client: PluginClientContext, { id, name, light, dark }: Palette) {
   try {
     (client as unknown as SystemThemeHost).addTheme({ id, name, appearance: "system", light, dark });
   } catch {
-    // Every app runs this itself, so one daemon serves both kinds of app. Other apps reject
-    // "system" before recording the theme, which leaves the ids below free.
-    client.addTheme({ id: `${id}-light`, name: `${name} Light`, appearance: "light", colors: light });
-    client.addTheme({ id: `${id}-dark`, name: `${name} Dark`, appearance: "dark", colors: dark });
+    return false;
   }
+  // Since 0.21 an app skips an unsupported theme without throwing (getpaseo/paseo#12874), so
+  // reuse the id: it is a duplicate only where the theme above was registered.
+  let removeProbe: () => void;
+  try {
+    removeProbe = client.addTheme({ id, name, appearance: "light", colors: light });
+  } catch {
+    return true;
+  }
+  removeProbe();
+  return false;
 }
